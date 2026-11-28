@@ -2,7 +2,7 @@
 const INVITATION_CONFIG = {
   countdownDate: "2027-01-03T08:00",
   musicEnabled: true,
-  customMusicUrl: "https://docs.google.com/uc?export=download&id=1s_evYAiacKIv0ULSZRhU0qDKXOV58mQB"
+  customMusicUrl: "assets/backsound.mp3"
 };
 window.addEventListener('DOMContentLoaded', () => {
   if (window.lucide) lucide.createIcons();
