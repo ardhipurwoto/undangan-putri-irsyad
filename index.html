@@ -13,16 +13,16 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body class="min-h-screen flex justify-center">
-  <div class="theme-traditional inv-surface w-full max-w-[480px] shadow-2xl min-h-screen relative overflow-x-clip">
+  <div class="theme-resmi inv-surface w-full max-w-[480px] shadow-2xl min-h-screen relative overflow-x-clip">
 
 
         <!-- COVER OVERLAY (DAPAT DI ON/OFF & DIBUKA DENGAN ANIMASI TRANSISI) -->
-        <div id="invCoverOverlay" class="cover-transition relative w-full min-h-[780px] flex flex-col justify-between items-center text-center p-8 text-white z-40 bg-stone-900 fixed inset-0 z-50 min-h-screen max-w-[480px] mx-auto" style="display: flex; opacity: 1; transform: translateY(0px);" data-opened="false">
+        <div id="invCoverOverlay" class="cover-transition relative w-full min-h-[780px] flex flex-col justify-between items-center text-center p-8 text-white z-40 bg-stone-900 fixed inset-0 z-50 min-h-screen max-w-[480px] mx-auto" style="display: flex; opacity: 1; transform: translateY(0px);">
           <img id="pv_coverBg" src="assets/foto-1.jpg" alt="Cover Pernikahan" class="absolute inset-0 w-full h-full object-cover opacity-55 transition-transform duration-1000 scale-105">
           <div class="absolute inset-0 bg-gradient-to-b from-black/50 via-black/30 to-black/80"></div>
 
           <div class="relative z-10 mt-6 space-y-2 animate-hero-in">
-            <p id="pv_coverSubtitle" class="text-xs uppercase tracking-[0.3em] text-amber-200/90 font-medium">Pernikahan suci</p>
+            <p id="pv_coverSubtitle" class="text-xs uppercase tracking-[0.3em] text-amber-200/90 font-medium">THE WEDDING OF</p>
             <h2 class="font-script text-5xl sm:text-6xl text-white drop-shadow-md">
               <span id="pv_coverGroom">Putri</span> &amp; <span id="pv_coverBride"> Irsyad</span>
             </h2>
@@ -70,13 +70,13 @@
         <!-- FLOATING MUSIC CONTROLS (PLAY/PAUSE & MUTE/UNMUTE) -->
         <div id="floatingMusicControls" class="fixed bottom-5 right-5 z-30 flex flex-col gap-2" style="display: flex;">
           <button type="button" id="floatingMusicBtn" onclick="toggleAudioMusic()" title="Putar / Hentikan Musik" class="w-10 h-10 rounded-full inv-primary-bg text-white shadow-lg flex items-center justify-center hover:scale-105 transition">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="disc-3" aria-hidden="true" id="musicDiscIcon" class="lucide lucide-disc-3 w-5 h-5 animate-spin-slow paused-spin"><circle cx="12" cy="12" r="10"></circle><path d="M6 12c0-1.7.7-3.2 1.8-4.2"></path><circle cx="12" cy="12" r="2"></circle><path d="M18 12c0 1.7-.7 3.2-1.8 4.2"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="disc-3" aria-hidden="true" id="musicDiscIcon" class="lucide lucide-disc-3 w-5 h-5 animate-spin-slow"><circle cx="12" cy="12" r="10"></circle><path d="M6 12c0-1.7.7-3.2 1.8-4.2"></path><circle cx="12" cy="12" r="2"></circle><path d="M18 12c0 1.7-.7 3.2-1.8 4.2"></path></svg>
           </button>
           <button type="button" id="floatingMuteBtn" onclick="toggleMuteMusic()" title="Mute / Unmute Lagu" class="w-10 h-10 rounded-full inv-card border inv-border inv-primary-text shadow-lg flex items-center justify-center hover:scale-105 transition">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="volume-2" aria-hidden="true" id="musicMuteIcon" class="lucide lucide-volume-2 w-4 h-4"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"></path><path d="M16 9a5 5 0 0 1 0 6"></path><path d="M19.364 18.364a9 9 0 0 0 0-12.728"></path></svg>
           </button>
         </div>
-        <audio id="bgAudioPlayer" loop="" preload="none" src="https://docs.google.com/uc?export=download&amp;id=1s_evYAiacKIv0ULSZRhU0qDKXOV58mQB"></audio>
+        <audio id="bgAudioPlayer" loop="" preload="none" src="assets/backsound.mp3"></audio>
 
         <!-- ISI UTAMA UNDANGAN (UKURAN TEKS ISI DINAIKKAN +2 POINT AGAR LEBIH JELAS) -->
         <div class="font-body pb-12 text-[15px] leading-relaxed">
@@ -117,7 +117,7 @@
 
             <!-- Pria -->
             <div class="space-y-3">
-              <div id="pv_groomPhotoWrap" class="w-36 h-36 mx-auto rounded-full overflow-hidden border-4 inv-border shadow-md transition-transform duration-500 hover:scale-105 is-visible" style="display: none;">
+              <div id="pv_groomPhotoWrap" class="w-36 h-36 mx-auto rounded-full overflow-hidden border-4 inv-border shadow-md transition-transform duration-500 hover:scale-105" style="display: none;">
                 <img id="pv_groomPhoto" src="assets/foto-2.jpg" alt="Mempelai Pria" class="w-full h-full object-cover">
               </div>
               <div>
@@ -131,7 +131,7 @@
 
             <!-- Wanita -->
             <div class="space-y-3">
-              <div id="pv_bridePhotoWrap" class="w-36 h-36 mx-auto rounded-full overflow-hidden border-4 inv-border shadow-md transition-transform duration-500 hover:scale-105 is-visible" style="display: none;">
+              <div id="pv_bridePhotoWrap" class="w-36 h-36 mx-auto rounded-full overflow-hidden border-4 inv-border shadow-md transition-transform duration-500 hover:scale-105" style="display: none;">
                 <img id="pv_bridePhoto" src="assets/foto-3.jpg" alt="Mempelai Wanita" class="w-full h-full object-cover">
               </div>
               <div>
@@ -152,19 +152,19 @@
             <!-- Countdown Box -->
             <div id="sec_countdown" class="grid grid-cols-4 gap-2 text-center is-visible" style="display: grid;">
               <div class="p-3 rounded-2xl inv-card border inv-border shadow-sm">
-                <span id="cd_days" class="block font-heading text-2xl font-bold inv-primary-text">36</span>
+                <span id="cd_days" class="block font-heading text-2xl font-bold inv-primary-text">35</span>
                 <span class="text-xs inv-muted uppercase">Hari</span>
               </div>
               <div class="p-3 rounded-2xl inv-card border inv-border shadow-sm">
-                <span id="cd_hours" class="block font-heading text-2xl font-bold inv-primary-text">08</span>
+                <span id="cd_hours" class="block font-heading text-2xl font-bold inv-primary-text">10</span>
                 <span class="text-xs inv-muted uppercase">Jam</span>
               </div>
               <div class="p-3 rounded-2xl inv-card border inv-border shadow-sm">
-                <span id="cd_minutes" class="block font-heading text-2xl font-bold inv-primary-text">34</span>
+                <span id="cd_minutes" class="block font-heading text-2xl font-bold inv-primary-text">26</span>
                 <span class="text-xs inv-muted uppercase">Menit</span>
               </div>
               <div class="p-3 rounded-2xl inv-card border inv-border shadow-sm">
-                <span id="cd_seconds" class="block font-heading text-2xl font-bold inv-primary-text">17</span>
+                <span id="cd_seconds" class="block font-heading text-2xl font-bold inv-primary-text">22</span>
                 <span class="text-xs inv-muted uppercase">Detik</span>
               </div>
             </div>
@@ -192,9 +192,9 @@
             </div>
 
             <!-- Card Resepsi -->
-            <div id="sec_resepsi" class="p-6 rounded-3xl inv-card border inv-border text-center space-y-3 shadow-sm transition-all duration-300 hover:shadow-md" style="display: none;">
+            <div id="sec_resepsi" class="p-6 rounded-3xl inv-card border inv-border text-center space-y-3 shadow-sm transition-all duration-300 hover:shadow-md is-visible" style="">
               <div class="w-11 h-11 mx-auto rounded-full inv-soft-bg inv-primary-text flex items-center justify-center">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="party-popper" aria-hidden="true" class="lucide lucide-party-popper w-5 h-5"><path d="M5.8 11.3 2 22l10.7-3.79"></path><path d="M4 3h.01"></path><path d="M22 8h.01"></path><path d="M15 2h.01"></path><path d="M22 20h.01"></path><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"></path><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17"></path><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7"></path><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"></path></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="party-popper" aria-hidden="true" class="lucide lucide-party-popper w-5 h-5"><path d="M10 2.015a3 3 0 01.836 3.216"></path><path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2"></path><path d="M15 2h.01"></path><path d="M21 16h.01"></path><path d="M22 11.764a3 3 0 00-4.246.247"></path><path d="M22 7h.01"></path><path d="M3.828 15.828 8.13 20.13"></path><path d="m5.46 11.462 7.001 7"></path><path d="M6 3h.01"></path><path d="M6.591 8.465a1 1 0 011.585-.249l7.595 7.454a1 1 0 01-.341 1.646l-12.134 4.68A1 1 0 012 20.713L6.54 8.579z"></path></svg>
               </div>
               <h3 id="pv_resepsiTitle" class="font-heading text-2xl font-bold">Resepsi Pernikahan</h3>
               <div class="space-y-1 text-sm">
@@ -202,12 +202,8 @@
                 <p id="pv_resepsiTime" class="inv-primary-text font-semibold">Pukul 12.00 WIB - Selesai</p>
               </div>
               <div class="pt-2 border-t inv-border space-y-1">
-                <p id="pv_resepsiVenue" class="text-sm font-bold"> Resto Jowo Ndeles</p>
-                <p id="pv_resepsiAddress" class="text-sm inv-muted leading-relaxed">Jl. Kedungmundu Raya Semarang
-
-Mengingat Resepsi Pernikahan menggunakan sistem LADOSAN/ DAHARAN LADOSAN, demi kenyamanan bersama dan agar tidak melewatkan prosesi serta hidangan yang disajikan, mohon Bapak/ Ibu/ Sdr./ i berkenan hadir tepat waktu.
-
-Terimakasih</p>
+                <p id="pv_resepsiVenue" class="text-sm font-bold">Mengingat Resepsi Pernikahan menggunakan sistem LADOSAN/ DAHARAN LADOSAN, demi kenyamanan bersama dan agar tidak melewatkan prosesi serta hidangan yang disajikan, mohon Bapak/ Ibu/ Sdr./ i berkenan hadir tepat waktu.  Terimakasih</p>
+                <p id="pv_resepsiAddress" class="text-sm inv-muted leading-relaxed">  Resto Jowo Ndeles - Jl. Kedungmundu Raya Semarang</p>
               </div>
               <div class="pt-2">
                 <a id="pv_resepsiMap" href="https://maps.app.goo.gl/w38K3G5SYi8ANdBY6" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl inv-primary-bg text-white text-sm font-semibold shadow-sm hover:opacity-90 active:scale-95 transition">
@@ -227,22 +223,22 @@ Terimakasih</p>
 
             <div class="space-y-3">
               <div class="p-4 rounded-2xl inv-card border inv-border space-y-1.5 transition-transform duration-300 hover:translate-x-1">
-                <h4 id="pv_story1Title" class="text-sm font-bold inv-primary-text">Pertama Bertemu</h4>
-                <p id="pv_story1Desc" class="text-sm inv-muted leading-relaxed">Pertemuan tak terduga di sebuah acara seminar arsitektur dan bisnis di Semarang menjadi awal perkenalan kami.</p>
+                <h4 id="pv_story1Title" class="text-sm font-bold inv-primary-text"> Juni 2026 - Awal Pertemuan</h4>
+                <p id="pv_story1Desc" class="text-sm inv-muted leading-relaxed">Diawali pertemuan sederhana pada 23 Juni 2026 pada sebuah acara sederhana namun seru. Tidak ada perjalanan panjang pada kisah cinta ini. Memang sudah menjadi perjalanan takdir kami  saling dipertemukan. Semoga catatan jodoh kami ini menjadikan Allah ridho dan semakin sayang pada kami, melindungi kami, menyelamatkan kami di dunia dan di akherat kelak.</p>
               </div>
               <div class="p-4 rounded-2xl inv-card border inv-border space-y-1.5 transition-transform duration-300 hover:translate-x-1">
-                <h4 id="pv_story2Title" class="text-sm font-bold inv-primary-text">Lamaran Keluarga</h4>
+                <h4 id="pv_story2Title" class="text-sm font-bold inv-primary-text">September 2026 - Memantapkan Hati</h4>
                 <p id="pv_story2Desc" class="text-sm inv-muted leading-relaxed">Dengan restu kedua orang tua, kami memantapkan hati untuk mengikat janji dalam acara khitbah yang hangat.</p>
               </div>
               <div class="p-4 rounded-2xl inv-card border inv-border space-y-1.5 transition-transform duration-300 hover:translate-x-1">
-                <h4 id="pv_story3Title" class="text-sm font-bold inv-primary-text">Menuju Pelaminan</h4>
-                <p id="pv_story3Desc" class="text-sm inv-muted leading-relaxed">InsyaAllah pada Desember 2026 kami melangkah ke babak baru membangun keluarga sakinah mawaddah warahmah.</p>
+                <h4 id="pv_story3Title" class="text-sm font-bold inv-primary-text">Oktober 2026 - Menuju Halal</h4>
+                <p id="pv_story3Desc" class="text-sm inv-muted leading-relaxed">Insya Allah pada Januari 2027  kami melangkah ke babak baru membangun keluarga sakinah mawaddah warahmah.</p>
               </div>
             </div>
           </section>
 
           <!-- GALERI FOTO (KLIK FULLSCREEN TOGGLE) -->
-          <section id="sec_gallery" class="px-6 py-8 space-y-5 reveal-section scroll-mt-14 is-visible">
+          <section id="sec_gallery" class="px-6 py-8 space-y-5 reveal-section scroll-mt-14 is-visible" style="">
             <div class="text-center space-y-1">
               <p class="text-xs uppercase tracking-[0.25em] inv-primary-text font-bold">Captured Moments</p>
               <h2 class="font-heading text-3xl font-bold">Galeri Foto</h2>
@@ -250,36 +246,12 @@ Terimakasih</p>
             </div>
             <div id="pv_galleryGrid" class="grid grid-cols-3 gap-2">
             <div onclick="openGalleryLightbox(this.querySelector('img').src)" title="Klik untuk memperbesar" class="aspect-square rounded-2xl overflow-hidden border inv-border shadow-sm bg-amber-50 cursor-zoom-in">
-              <img src="https://placehold.co/400x400/e7dfd3/78716c?text=Momen+1" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e7dfd3/78716c?text=Momen+1';" alt="Galeri 1" class="w-full h-full object-cover hover:scale-105 transition duration-500">
-            </div>
-            <div onclick="openGalleryLightbox(this.querySelector('img').src)" title="Klik untuk memperbesar" class="aspect-square rounded-2xl overflow-hidden border inv-border shadow-sm bg-amber-50 cursor-zoom-in">
-              <img src="https://placehold.co/400x400/e7dfd3/78716c?text=Momen+2" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e7dfd3/78716c?text=Momen+2';" alt="Galeri 2" class="w-full h-full object-cover hover:scale-105 transition duration-500">
-            </div>
-            <div onclick="openGalleryLightbox(this.querySelector('img').src)" title="Klik untuk memperbesar" class="aspect-square rounded-2xl overflow-hidden border inv-border shadow-sm bg-amber-50 cursor-zoom-in">
-              <img src="https://placehold.co/400x400/e7dfd3/78716c?text=Momen+3" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e7dfd3/78716c?text=Momen+3';" alt="Galeri 3" class="w-full h-full object-cover hover:scale-105 transition duration-500">
-            </div>
-            <div onclick="openGalleryLightbox(this.querySelector('img').src)" title="Klik untuk memperbesar" class="aspect-square rounded-2xl overflow-hidden border inv-border shadow-sm bg-amber-50 cursor-zoom-in">
-              <img src="https://placehold.co/400x400/e7dfd3/78716c?text=Momen+4" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e7dfd3/78716c?text=Momen+4';" alt="Galeri 4" class="w-full h-full object-cover hover:scale-105 transition duration-500">
-            </div>
-            <div onclick="openGalleryLightbox(this.querySelector('img').src)" title="Klik untuk memperbesar" class="aspect-square rounded-2xl overflow-hidden border inv-border shadow-sm bg-amber-50 cursor-zoom-in">
-              <img src="https://placehold.co/400x400/e7dfd3/78716c?text=Momen+5" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e7dfd3/78716c?text=Momen+5';" alt="Galeri 5" class="w-full h-full object-cover hover:scale-105 transition duration-500">
-            </div>
-            <div onclick="openGalleryLightbox(this.querySelector('img').src)" title="Klik untuk memperbesar" class="aspect-square rounded-2xl overflow-hidden border inv-border shadow-sm bg-amber-50 cursor-zoom-in">
-              <img src="https://placehold.co/400x400/e7dfd3/78716c?text=Momen+6" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e7dfd3/78716c?text=Momen+6';" alt="Galeri 6" class="w-full h-full object-cover hover:scale-105 transition duration-500">
-            </div>
-            <div onclick="openGalleryLightbox(this.querySelector('img').src)" title="Klik untuk memperbesar" class="aspect-square rounded-2xl overflow-hidden border inv-border shadow-sm bg-amber-50 cursor-zoom-in">
-              <img src="https://placehold.co/400x400/e7dfd3/78716c?text=Momen+7" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e7dfd3/78716c?text=Momen+7';" alt="Galeri 7" class="w-full h-full object-cover hover:scale-105 transition duration-500">
-            </div>
-            <div onclick="openGalleryLightbox(this.querySelector('img').src)" title="Klik untuk memperbesar" class="aspect-square rounded-2xl overflow-hidden border inv-border shadow-sm bg-amber-50 cursor-zoom-in">
-              <img src="https://placehold.co/400x400/e7dfd3/78716c?text=Momen+8" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e7dfd3/78716c?text=Momen+8';" alt="Galeri 8" class="w-full h-full object-cover hover:scale-105 transition duration-500">
-            </div>
-            <div onclick="openGalleryLightbox(this.querySelector('img').src)" title="Klik untuk memperbesar" class="aspect-square rounded-2xl overflow-hidden border inv-border shadow-sm bg-amber-50 cursor-zoom-in">
-              <img src="https://placehold.co/400x400/e7dfd3/78716c?text=Momen+9" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e7dfd3/78716c?text=Momen+9';" alt="Galeri 9" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="assets/foto-4.jpg" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e7dfd3/78716c?text=Momen+1';" alt="Galeri 1" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div></div>
           </section>
 
           <!-- AMPLOP DIGITAL / KIRIM HADIAH -->
-          <section id="sec_gift" class="px-6 py-8 space-y-5 reveal-section scroll-mt-14 is-visible">
+          <section id="sec_gift" class="px-6 py-8 space-y-5 reveal-section scroll-mt-14 is-visible" style="display: none;">
             <div class="text-center space-y-2">
               <p class="text-xs uppercase tracking-[0.25em] inv-primary-text font-bold">Wedding Gift</p>
               <h2 class="font-heading text-3xl font-bold">Amplop Digital</h2>
@@ -290,12 +262,12 @@ Terimakasih</p>
               <!-- Rekening 1 -->
               <div class="p-5 rounded-3xl inv-card border inv-border shadow-sm space-y-3">
                 <div class="flex items-center justify-between">
-                  <span id="pv_bank1Name" class="text-base font-extrabold inv-primary-text tracking-wide">BANK BCA</span>
+                  <span id="pv_bank1Name" class="text-base font-extrabold inv-primary-text tracking-wide"></span>
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="credit-card" aria-hidden="true" class="lucide lucide-credit-card w-5 h-5 inv-muted"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line><path d="M6 14h2"></path></svg>
                 </div>
                 <div>
-                  <p id="pv_bank1Number" class="text-xl font-bold tracking-wider">0098765432</p>
-                  <p class="text-sm inv-muted">a.n. <span id="pv_bank1Holder" class="font-semibold">a.n. Prakadani Bagas Saputra</span></p>
+                  <p id="pv_bank1Number" class="text-xl font-bold tracking-wider"></p>
+                  <p class="text-sm inv-muted">a.n. <span id="pv_bank1Holder" class="font-semibold"></span></p>
                 </div>
                 <button type="button" onclick="copyTextById('pv_bank1Number')" class="w-full py-2.5 rounded-xl inv-soft-bg inv-primary-text text-sm font-bold flex items-center justify-center gap-1.5 hover:opacity-85 active:scale-95 transition">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="copy" aria-hidden="true" class="lucide lucide-copy w-4 h-4"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>
@@ -304,7 +276,7 @@ Terimakasih</p>
               </div>
 
               <!-- Rekening 2 -->
-              <div id="sec_bank2" class="p-5 rounded-3xl inv-card border inv-border shadow-sm space-y-3 is-visible">
+              <div id="sec_bank2" class="p-5 rounded-3xl inv-card border inv-border shadow-sm space-y-3 is-visible" style="">
                 <div class="flex items-center justify-between">
                   <span id="pv_bank2Name" class="text-base font-extrabold inv-primary-text tracking-wide">BANK MANDIRI</span>
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="credit-card" aria-hidden="true" class="lucide lucide-credit-card w-5 h-5 inv-muted"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line><path d="M6 14h2"></path></svg>
@@ -320,12 +292,12 @@ Terimakasih</p>
               </div>
 
               <!-- Alamat Kado Fisik -->
-              <div id="sec_giftAddress" class="p-4 rounded-2xl inv-card border inv-border text-center space-y-1.5 is-visible">
+              <div id="sec_giftAddress" class="p-4 rounded-2xl inv-card border inv-border text-center space-y-1.5 is-visible" style="">
                 <p class="text-sm font-bold inv-primary-text flex items-center justify-center gap-1.5">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="package" aria-hidden="true" class="lucide lucide-package w-4 h-4"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"></path><path d="M12 22V12"></path><polyline points="3.29 7 12 12 20.71 7"></polyline><path d="m7.5 4.27 9 5.15"></path></svg>
                   <span>Kirim Hadiah Fisik</span>
                 </p>
-                <p id="pv_giftAddressText" class="text-sm inv-muted leading-relaxed">Jl. Pandanaran No. 45, Mugassari, Kec. Semarang Selatan, Kota Semarang</p>
+                <p id="pv_giftAddressText" class="text-sm inv-muted leading-relaxed">Tanpa mengurangi rasa hormat, bahwa kami tidak menerima tali asih berupa uang maupun barang (kado). Kehadiran dan doa restu Bapak/ Ibu/ Saudara/ i merupakan hadiah terindah bagi kami. </p>
               </div>
             </div>
           </section>
@@ -354,8 +326,8 @@ Terimakasih</p>
           </section>
 
           <!-- FOOTER PENUTUP -->
-          <footer class="px-6 pt-6 pb-8 text-center space-y-4 border-t inv-border reveal-section">
-            <p id="pv_closingText" class="text-sm inv-muted leading-relaxed">TERIMA KASIH ATAS DOA RESTU DAN KEHADIRANNYA, DITUNGGU !</p>
+          <footer class="px-6 pt-6 pb-8 text-center space-y-4 border-t inv-border reveal-section is-visible">
+            <p id="pv_closingText" class="text-sm inv-muted leading-relaxed">Terima kasih Atas Kehadiran dan Doa Restunya</p>
             <h3 class="font-script text-4xl inv-primary-text">
               <span id="pv_footerGroom">Putri</span> &amp; <span id="pv_footerBride"> Irsyad</span>
             </h3>
